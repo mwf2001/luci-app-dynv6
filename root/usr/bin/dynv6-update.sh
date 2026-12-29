@@ -56,7 +56,7 @@ update_address(){
 
   # send addresses to dynv6
   ret6=`$bin "http://dynv6.com/api/update?hostname=$hostname&ipv6=$current&token=$token" 2>/dev/null`
-  ret4=`$bin "http://ipv4.dynv6.com/api/update?hostname=$hostname&ipv4=auto&token=$token" 2>/dev/null`
+  #  ret4=`$bin "http://ipv4.dynv6.com/api/update?hostname=$hostname&ipv4=auto&token=$token" 2>/dev/null`
 
   # save current address
   if [ "$ret6" = "addresses updated" ];then
