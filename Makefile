@@ -5,7 +5,7 @@
 
 include $(TOPDIR)/rules.mk
 
-LUCI_TITLE:=dynv6 ddns script
+LUCI_TITLE:=dynv6 ddns script,only ipv6.
 LUCI_DEPENDS:= +luci-compat
 
 PKG_VERSION:=1.0.0
